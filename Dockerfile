@@ -8,7 +8,7 @@ RUN npm run build
 
 # serve stage
 # non-root nginx on :8080, so the container runs read-only with every capability dropped
-FROM nginxinc/nginx-unprivileged:1.29-alpine
+FROM nginxinc/nginx-unprivileged:1.31-alpine
 # patched OS packages on every build (the weekly scheduled run rebuilds this layer)
 USER root
 RUN apk upgrade --no-cache
