@@ -12,3 +12,7 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # majors (React, Vite, Tailwind) need code changes: done by hand, not by a bot
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
