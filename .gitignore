@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# exported findings are private data, never committed
+findings-*.json
